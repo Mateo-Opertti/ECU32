@@ -1,6 +1,6 @@
 # Videos de los ensayos
 
-Videos de los ensayos sobre hardware de la ECU32, descritos en la sección 14 de la documentación de diseño. Las pruebas se realizaron en ambas placas.
+Videos de los ensayos sobre hardware de la ECU32, descritos en la sección 14 de la documentación de diseño.
 
 | Video | Qué muestra |
 |---|---|
