@@ -1,4 +1,3 @@
-# Manual de usuario
+﻿# Manual de usuario
 
-`UM-ECU32.pdf`: manual de usuario compilado.
-Opcionalmente, las fuentes LaTeX en una subcarpeta `src/`.
+[Manual_de_Usuario_ECU32.pdf](Manual_de_Usuario_ECU32.pdf): manual de usuario de la ECU32.

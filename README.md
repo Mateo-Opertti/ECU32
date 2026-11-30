@@ -9,6 +9,7 @@ Santiago Acosta · Mateo Opertti
 <p align="center">
   <a href="hardware/schematic/ECU32_Schematic.pdf"><b>Esquemático</b></a> ·
   <a href="hardware/pcb/ECU32_PCB_Layout.pdf"><b>PCB Layout</b></a> ·
+  <a href="docs/manual/Manual_de_Usuario_ECU32.pdf"><b>Manual de usuario</b></a> ·
   <a href="#galería"><b>Fotos reales</b></a>
 </p>
 
@@ -332,12 +333,10 @@ ECU32/
 │   │   ├── renders/       Renders 3D
 │   │   ├── pcb/           Capturas del layout
 │   │   └── photos/        Fotos de la placa armada y del separador
-│   ├── manual/            Manual de usuario UM-ECU32                     [pendiente]
+│   ├── manual/            Manual de usuario (PDF)
 │   └── reports/           Anteproyecto (informe final pendiente)
 └── README.md
 ```
-
-Las carpetas marcadas como *pendiente* todavía sólo tienen un `README.md` que explica qué va adentro y cómo exportarlo desde Altium.
 
 ---
 
@@ -368,11 +367,14 @@ Las carpetas marcadas como *pendiente* todavía sólo tienen un `README.md` que 
 | Esquemático | Terminado |
 | PCB layout | Terminado, fabricado por JLCPCB en octubre de 2026 |
 | Componentes | Recibidos |
-| Armado | Placa armada |
+| Armado | Dos placas armadas (A y B) |
 | Gabinete | Separadores impresos en 3D |
-| Bring-up | En curso |
-| Firmware | En curso: programas de prueba por periférico listos |
-| Entrega final | 30/11/2026 |
+| Bring-up | Terminado: todas las interfaces funcionaron en los ensayos |
+| Ensayos de protección | ±32 V en todos los terminales de E/S y bus sin daño (salvo líneas del ESP32, excluidas) |
+| Criterios de éxito | 21 de 25 cumplidos, 1 parcial, 3 no cumplidos (CE-05, CE-13, CE-16) |
+| Firmware | Programas de prueba por periférico |
+| Manual de usuario | [Terminado](docs/manual/Manual_de_Usuario_ECU32.pdf) |
+| Entrega final | Entregado el 30/11/2026 |
 
 ---
 
